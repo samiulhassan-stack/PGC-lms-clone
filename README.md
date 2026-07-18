@@ -1,97 +1,274 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Punjab College - Learning Management System (LMS)
 
-# Getting Started
+A professional, full-featured React Native mobile application for Punjab College's Learning Management System. This app provides a comprehensive platform for students, teachers, and administrators to manage academic activities.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## 🎓 Features
 
-## Step 1: Start Metro
+### Student Module
+- **Dashboard**: Overview of attendance, CGPA, courses, and assignments
+- **Courses**: Browse and manage enrolled courses with progress tracking
+- **Assignments**: View, submit, and track assignment status with due dates
+- **Attendance**: Monitor course-wise and overall attendance records
+- **Results**: View examination results, grades, and CGPA
+- **Notices**: Stay updated with college announcements and notifications
+- **Events**: Browse and register for college events
+- **Timetable**: View weekly class schedule
+- **Profile**: Manage personal and academic information
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+### Authentication
+- Role-based login (Student, Teacher, Admin)
+- Secure password handling
+- Remember me functionality
+- Professional onboarding flow
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+### Design Highlights
+- **Modern UI/UX**: Clean, intuitive interface with consistent design language
+- **Professional Color Scheme**: Blue primary theme representing education
+- **Responsive Components**: Optimized for different screen sizes
+- **Smooth Animations**: Enhanced user experience with subtle transitions
+- **Icon-based Navigation**: Easy-to-understand visual navigation
+- **Material Design Principles**: Elevation, shadows, and proper spacing
 
-```sh
-# Using npm
-npm start
+## 🏗️ Project Structure
 
-# OR using Yarn
-yarn start
+```
+MyFirstAppCLI/
+├── src/
+│   ├── components/          # Reusable UI components
+│   │   ├── AssignmentCard.tsx
+│   │   ├── CourseCard.tsx
+│   │   ├── DashboardCard.tsx
+│   │   ├── Header.tsx
+│   │   ├── NoticeCard.tsx
+│   │   ├── QuickAccessCard.tsx
+│   │   └── SearchBar.tsx
+│   │
+│   ├── data/               # Mock data and data management
+│   │   └── mockData.ts
+│   │
+│   ├── navigation/         # Navigation configuration
+│   │   ├── AppNavigator.tsx
+│   │   └── StudentBottomTabs.tsx
+│   │
+│   ├── screens/           # Screen components
+│   │   ├── Auth/
+│   │   │   ├── LoginScreen.tsx
+│   │   │   └── RoleSelectionScreen.tsx
+│   │   ├── Splash/
+│   │   │   └── WelcomeScreen.tsx
+│   │   └── Student/
+│   │       ├── AssignmentsScreen.tsx
+│   │       ├── AttendanceScreen.tsx
+│   │       ├── CoursesScreen.tsx
+│   │       ├── EventsScreen.tsx
+│   │       ├── NoticesScreen.tsx
+│   │       ├── ProfileScreen.tsx
+│   │       ├── ResultsScreen.tsx
+│   │       ├── StudentDashboard.tsx
+│   │       └── TimetableScreen.tsx
+│   │
+│   ├── styles/            # Global styles and theming
+│   │   ├── colors.ts
+│   │   ├── spacing.ts
+│   │   └── typography.ts
+│   │
+│   └── types/             # TypeScript type definitions
+│       └── index.ts
+│
+├── android/               # Android native code
+├── ios/                   # iOS native code
+└── App.tsx               # App entry point
 ```
 
-## Step 2: Build and run your app
+## 🎨 Design System
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+### Color Palette
+- **Primary**: `#0A4FA3` - Professional blue for main elements
+- **Secondary**: `#FF6B35` - Orange accent for CTAs
+- **Success**: `#4CAF50` - Green for positive actions
+- **Warning**: `#FF9800` - Orange for alerts
+- **Error**: `#F44336` - Red for errors
+- **Background**: `#F5F7FB` - Light gray background
 
-### Android
+### Typography
+- Consistent font sizes and weights
+- Hierarchical text styles (h1-h6, body, caption)
+- Proper line heights for readability
 
-```sh
-# Using npm
+### Spacing
+- 8px base unit for consistent spacing
+- Predefined spacing values (xs, sm, md, lg, xl, xxl)
+- Consistent padding and margins
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js (v14 or higher)
+- React Native CLI
+- Android Studio (for Android development)
+- Xcode (for iOS development, macOS only)
+- Java Development Kit (JDK)
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   cd MyFirstAppCLI
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Install iOS dependencies (macOS only)**
+   ```bash
+   cd ios
+   pod install
+   cd ..
+   ```
+
+### Running the App
+
+#### Android
+```bash
 npm run android
-
-# OR using Yarn
-yarn android
+# or
+npx react-native run-android
 ```
 
-### iOS
-
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
-
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
-
-```sh
-bundle install
-```
-
-Then, and every time you update your native dependencies, run:
-
-```sh
-bundle exec pod install
-```
-
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
-
-```sh
-# Using npm
+#### iOS (macOS only)
+```bash
 npm run ios
-
-# OR using Yarn
-yarn ios
+# or
+npx react-native run-ios
 ```
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+#### Start Metro Bundler
+```bash
+npm start
+# or
+npx react-native start
+```
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+## 📱 Demo Credentials
 
-## Step 3: Modify your app
+For testing purposes, use these credentials:
 
-Now that you have successfully run the app, let's make changes!
+**Student Login:**
+- Email: `student@pgc.edu.pk`
+- Password: `demo123`
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+**Teacher Login:**
+- Email: `teacher@pgc.edu.pk`
+- Password: `demo123`
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+**Admin Login:**
+- Email: `admin@pgc.edu.pk`
+- Password: `demo123`
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+## 🔧 Configuration
 
-## Congratulations! :tada:
+### Navigation
+The app uses React Navigation v7 with:
+- Stack Navigator for auth flow
+- Bottom Tab Navigator for main student interface
+- Native Stack for optimal performance
 
-You've successfully run and modified your React Native App. :partying_face:
+### State Management
+Currently using React hooks (useState, useEffect) for local state.
+For production, consider adding:
+- Redux Toolkit or Zustand for global state
+- React Query for server state management
+- AsyncStorage for local persistence
 
-### Now what?
+## 📦 Key Dependencies
 
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
+```json
+{
+  "react": "19.2.3",
+  "react-native": "0.86.0",
+  "@react-navigation/native": "^7.3.7",
+  "@react-navigation/native-stack": "^7.17.9",
+  "@react-navigation/bottom-tabs": "^7.18.7",
+  "react-native-screens": "^4.25.2",
+  "react-native-safe-area-context": "^5.8.0"
+}
+```
 
-# Troubleshooting
+## 🎯 Future Enhancements
 
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
+### Planned Features
+- [ ] Real API integration
+- [ ] Push notifications for announcements
+- [ ] Dark mode support
+- [ ] Offline mode with data synchronization
+- [ ] Assignment file upload/download
+- [ ] Live chat with teachers
+- [ ] Video lectures integration
+- [ ] Fee payment integration
+- [ ] Library management
+- [ ] Hostel management
+- [ ] Transport tracking
+- [ ] Parent portal
+- [ ] Multi-language support (Urdu, English)
 
-# Learn More
+### Teacher Module (Upcoming)
+- Class management
+- Attendance marking
+- Assignment creation and grading
+- Result posting
+- Student progress tracking
 
-To learn more about React Native, take a look at the following resources:
+### Admin Module (Upcoming)
+- User management
+- Course management
+- Department management
+- Analytics and reports
+- System configuration
 
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+## 🛠️ Development
+
+### Code Style
+- TypeScript for type safety
+- ESLint for code linting
+- Prettier for code formatting
+- Consistent naming conventions
+
+### Component Guidelines
+- Functional components with hooks
+- Props interface for TypeScript
+- Reusable and modular design
+- Proper separation of concerns
+
+### Best Practices
+- Use memo for performance optimization
+- Implement proper error boundaries
+- Handle loading and error states
+- Optimize images and assets
+- Use proper key props in lists
+
+## 📄 License
+
+This project is developed for Punjab College. All rights reserved.
+
+## 👥 Contributors
+
+- Development Team: Punjab College IT Department
+
+## 📞 Support
+
+For support and queries:
+- Email: support@punjabcollege.edu.pk
+- Phone: +92-XXX-XXXXXXX
+- Website: www.punjabcollege.edu.pk
+
+## 🙏 Acknowledgments
+
+- React Native Community
+- Punjab College Administration
+- All contributors and testers
+
+---
+
+**Made with ❤️ for Punjab College**
